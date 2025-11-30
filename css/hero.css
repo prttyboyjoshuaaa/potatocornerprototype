@@ -1,0 +1,259 @@
+.hero {
+  position: relative;
+  margin: 90px 0px 10px;
+  background: var(--dark_green);
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+.hero-content {
+  position: relative;
+  z-index: 10;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 8%;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 3rem;
+}
+.hero-text {
+  position: relative;
+  opacity: 0;
+  animation: slideInFromRight 1s ease forwards;
+  animation-delay: 0.2s;
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+.hero-text h1 {
+  font-family: "Rubik Mono One", monospace;
+  font-weight: 400;
+  font-style: normal;
+  color: var(--yellow);
+  font-size: 6rem;
+  line-height: 0.95;
+  margin-bottom: 0.8rem;
+  letter-spacing: -3px;
+  position: relative;
+  text-transform: uppercase;
+  text-shadow: 0 0 20px rgba(255, 215, 0, 0.5), 0 4px 8px rgba(0, 0, 0, 0.5);
+  opacity: 0;
+  animation: bounceIn 0.8s cubic-bezier(0.68, -0.55, 0.265, 1.55) forwards;
+  animation-delay: 0.4s;
+}
+.hero-text p {
+  color: var(--light_green);
+  font-size: 1rem;
+  line-height: 1.7;
+  margin-bottom: 2rem;
+  max-width: 420px;
+  text-align: right;
+  opacity: 0;
+  animation: fadeSlideUp 1s ease forwards;
+  animation-delay: 0.8s;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+.hero-image {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  animation: zoomRotate 1.2s ease forwards;
+  animation-delay: 0.3s;
+}
+.hero-image::before {
+  content: "UP TO 50% DISCOUNT";
+  position: absolute;
+  top: 15%;
+  right: -10%;
+  background: var(--yellow);
+  color: var(--dark);
+  padding: 0.9rem 1.8rem;
+  font-weight: 900;
+  font-size: 0.85rem;
+  letter-spacing: 1.5px;
+  border-radius: 12px;
+  transform: rotate(12deg);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+  z-index: 5;
+  animation: floatBadge 3s ease-in-out infinite;
+  white-space: nowrap;
+}
+.hero-image::after {
+  content: none;
+}
+.hero-image img {
+  width: 100%;
+  max-width: 550px;
+  height: auto;
+  filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.3))
+    drop-shadow(0 0 30px rgba(255, 215, 0, 0.1));
+  animation: float 4s ease-in-out infinite;
+  transition: transform 0.5s ease;
+  position: relative;
+  z-index: 2;
+  transform: translateX(-30px);
+}
+.hero-image img:hover {
+  transform: scale(1.08) rotate(-3deg);
+  filter: drop-shadow(0 25px 50px rgba(0, 0, 0, 0.6))
+    drop-shadow(0 0 40px rgba(255, 215, 0, 0.5));
+}
+@keyframes slideInFromRight {
+  from {
+    opacity: 0;
+    transform: translateX(80px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+@keyframes bounceIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+  70% {
+    transform: scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes zoomRotate {
+  from {
+    opacity: 0;
+    transform: scale(0.8) rotate(-10deg);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+@keyframes floatGlow {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+    opacity: 0.8;
+  }
+  50% {
+    transform: translate(30px, -30px) scale(1.1);
+    opacity: 1;
+  }
+}
+@keyframes floatBadge {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(var(--rotate, -15deg));
+  }
+  50% {
+    transform: translateY(-15px) rotate(calc(var(--rotate, -15deg) + 5deg));
+  }
+}
+@media (max-width: 1210px) {
+  .hero {
+    margin-top: 50px;
+    min-height: auto;
+    padding: 5rem 0;
+  }
+  .hero-content {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 4rem;
+  }
+  .hero-text {
+    order: 2;
+    align-items: center;
+    text-align: center;
+  }
+  .hero-text::before {
+    right: 50%;
+    transform: translateX(50%) rotate(3deg);
+  }
+  .hero-text h1 {
+    font-size: 6.5rem;
+  }
+  .hero-text p {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .hero-image {
+    order: 1;
+  }
+  .hero-image::before {
+    top: 10%;
+    right: 5%;
+  }
+  .hero-image img {
+    max-width: 500px;
+  }
+}
+@media (max-width: 700px) {
+  .hero {
+    padding: 3rem 0;
+  }
+  .hero-content {
+    padding: 0 5%;
+    gap: 3rem;
+  }
+  .hero-text::before {
+    font-size: 0.65rem;
+    padding: 0.4rem 1rem;
+    top: -30px;
+  }
+  .hero-text h1 {
+    font-size: 4rem;
+    letter-spacing: -2px;
+    margin-bottom: 1.5rem;
+  }
+  .hero-text p {
+    font-size: 0.95rem;
+    margin-bottom: 2rem;
+  }
+  .btn {
+    padding: 1rem 2.2rem;
+    font-size: 0.8rem;
+    letter-spacing: 1.5px;
+  }
+  .hero-image::before {
+    font-size: 0.5rem;
+    padding: 0.4rem 0.8rem;
+    top: 8%;
+    right: -2%;
+    border-radius: 8px;
+  }
+  .hero-image img {
+    max-width: 350px;
+  }
+}

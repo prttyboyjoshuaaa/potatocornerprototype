@@ -1,0 +1,80 @@
+#backToTop,
+#messengerBtn,
+#storeLocatorBtn,
+#whatsShakingBtn {
+  position: fixed;
+  right: 30px;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 9999;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(0);
+}
+#backToTop.show,
+#messengerBtn.show,
+#storeLocatorBtn.show,
+#whatsShakingBtn.show {
+  opacity: 1;
+  visibility: visible;
+}
+#backToTop {
+  bottom: 210px;
+  background: #00ad43;
+  color: #fff;
+  border: none;
+  font-size: 1.4rem;
+}
+#backToTop:hover {
+  background: #00963a;
+  transform: translateY(-4px);
+}
+#whatsShakingBtn {
+  bottom: 150px;
+  background: #ffd700;
+  color: #1f2937;
+  font-size: 1.4rem;
+  text-decoration: none;
+}
+#whatsShakingBtn:hover {
+  background: #ffc107;
+  transform: translateY(-4px);
+}
+#storeLocatorBtn {
+  bottom: 90px;
+  background: #ffb300;
+  color: #fff;
+  font-size: 1.4rem;
+  text-decoration: none;
+}
+#storeLocatorBtn:hover {
+  background: #e0a000;
+  transform: translateY(-4px);
+}
+#messengerBtn {
+  bottom: 30px;
+  background: #0084ff;
+  color: #fff;
+  font-size: 1.4rem;
+  text-decoration: none;
+}
+#messengerBtn:hover {
+  background: #006fe0;
+  transform: translateY(-4px);
+}
+@media (max-width: 750px) {
+  #backToTop,
+  #messengerBtn,
+  #storeLocatorBtn,
+  #whatsShakingBtn {
+    width: 40px;
+    height: 40px;
+  }
+}

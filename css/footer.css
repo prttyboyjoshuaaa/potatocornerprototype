@@ -1,0 +1,119 @@
+.footer {
+  background: var(--green);
+  color: var(--white);
+  padding: 2rem 6%;
+  position: relative;
+}
+.footer-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2rem;
+}
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  padding-bottom: 1.2rem;
+}
+.footer-left {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+.footer-links {
+  list-style: none;
+  display: flex;
+  gap: 1.8rem;
+  flex-wrap: wrap;
+  padding: 0;
+  margin: 0;
+}
+.footer-links a {
+  color: var(--white);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+.footer-links a:hover {
+  color: var(--yellow);
+}
+.footer-bottom {
+  font-size: 0.9rem;
+  color: var(--white);
+  opacity: 0.9;
+}
+.footer-right {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+.footer-social {
+  display: flex;
+  gap: 1rem;
+}
+.footer-social a {
+  color: var(--white);
+  font-size: 1.3rem;
+  transition: all 0.3s ease;
+}
+.footer-social a:hover {
+  color: var(--yellow);
+  text-shadow: 0 0 8px var(--yellow);
+  transform: translateY(-2px);
+}
+.footer-search {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.footer-search input {
+  padding: 0.6rem 1rem;
+  border-radius: 25px;
+  border: none;
+  outline: none;
+  width: 220px;
+  background: var(--light_green);
+  color: var(--dark);
+  font-size: 0.95rem;
+}
+.footer-search input::placeholder {
+  color: var(--dark);
+  opacity: 0.7;
+}
+.footer-search button {
+  background: var(--yellow);
+  color: var(--dark);
+  border: none;
+  border-radius: 25px;
+  padding: 0.6rem 1.2rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.footer-search button:hover {
+  background: var(--orange);
+  color: var(--white);
+  transform: scale(1.05);
+}
+@media (max-width: 1100px) {
+  .footer-top {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1.5rem;
+  }
+  .footer-right {
+    flex-direction: column;
+  }
+  .footer-search input {
+    width: 80%;
+  }
+  .footer-links {
+    justify-content: center;
+  }
+}

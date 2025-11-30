@@ -1,0 +1,202 @@
+.timeline-section {
+  background: linear-gradient(360deg, var(--light_green) 0%, var(--white) 100%);
+  padding: 6rem 8%;
+  position: relative;
+  overflow: hidden;
+}
+.timeline-title {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--green);
+  margin-bottom: 5rem;
+}
+.timeline {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 4px;
+  height: 100%;
+  background: linear-gradient(180deg, #00ad43, #f8eb0f);
+  transform: translateX(-50%);
+  border-radius: 2px;
+}
+.timeline-item {
+  position: relative;
+  width: 50%;
+  padding: 2rem 3rem;
+  box-sizing: border-box;
+}
+.timeline-item:nth-child(odd) {
+  left: 0;
+  text-align: right;
+}
+.timeline-item:nth-child(even) {
+  left: 50%;
+}
+.timeline-item::before {
+  content: attr(data-year);
+  position: absolute;
+  top: 20px;
+  width: 90px;
+  height: 40px;
+  background: var(--green);
+  color: var(--white);
+  font-weight: bold;
+  text-align: center;
+  line-height: 40px;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  font-size: 0.9rem;
+  z-index: 2;
+}
+.timeline-item:nth-child(odd)::before {
+  right: -120px;
+}
+.timeline-item:nth-child(even)::before {
+  left: -120px;
+}
+.timeline-content {
+  background: var(--white);
+  padding: 1.5rem 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  position: relative;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.timeline-content:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 173, 67, 0.25);
+}
+.timeline-content h3 {
+  font-size: 1.3rem;
+  color: var(--dark);
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+.timeline-content p {
+  color: var(--dark);
+  font-size: 1rem;
+}
+.timeline-item::after {
+  content: "";
+  position: absolute;
+  top: 30px;
+  width: 20px;
+  height: 20px;
+  background: var(--light_green);
+  border: 4px solid var(--green);
+  border-radius: 50%;
+  z-index: 2;
+}
+.timeline-item:nth-child(odd)::after {
+  right: -10px;
+}
+.timeline-item:nth-child(even)::after {
+  left: -10px;
+}
+@media screen and (max-width: 768px) {
+  .timeline-section {
+    padding: 3rem 1rem;
+  }
+
+  .timeline-title {
+    font-size: 1.8rem;
+    margin-bottom: 2.5rem;
+  }
+  .timeline::before {
+    left: 0;
+    transform: none;
+  }
+  .timeline-item {
+    width: 100%;
+    padding: 0 1rem 2.5rem 3rem;
+    left: 0;
+    text-align: left;
+  }
+  .timeline-item:nth-child(odd),
+  .timeline-item:nth-child(even) {
+    left: 0;
+    text-align: left;
+  }
+  .timeline-item::before {
+    position: relative;
+    display: inline-block;
+    top: auto;
+    left: auto;
+    right: auto;
+    margin-bottom: 0.8rem;
+    width: 80px;
+    height: 36px;
+    line-height: 36px;
+    font-size: 0.85rem;
+  }
+  .timeline-item:nth-child(odd)::before,
+  .timeline-item:nth-child(even)::before {
+    left: auto;
+    right: auto;
+  }
+  .timeline-item::after {
+    left: -9px;
+    top: 5px;
+    width: 18px;
+    height: 18px;
+    border-width: 3px;
+  }
+  .timeline-item:nth-child(odd)::after,
+  .timeline-item:nth-child(even)::after {
+    left: -9px;
+    right: auto;
+  }
+  .timeline-content {
+    padding: 1.2rem 1.5rem;
+  }
+  .timeline-content h3 {
+    font-size: 1.15rem;
+  }
+  .timeline-content p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+}
+@media screen and (max-width: 480px) {
+  .timeline-section {
+    padding: 2rem 0.75rem;
+  }
+  .timeline-title {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+  }
+  .timeline-item {
+    padding-left: 2.5rem;
+    padding-bottom: 2rem;
+  }
+  .timeline-item::before {
+    width: 70px;
+    height: 32px;
+    line-height: 32px;
+    font-size: 0.75rem;
+    margin-bottom: 0.6rem;
+  }
+  .timeline-item::after {
+    width: 14px;
+    height: 14px;
+    left: -7px;
+  }
+  .timeline-content {
+    padding: 1rem;
+    border-radius: 0.75rem;
+  }
+  .timeline-content h3 {
+    font-size: 1.05rem;
+  }
+  .timeline-content p {
+    font-size: 0.9rem;
+  }
+}

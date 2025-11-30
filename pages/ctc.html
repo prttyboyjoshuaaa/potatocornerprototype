@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Official Potato Corner website — join our franchise, explore events, and #FlavorTheMoment!" />
+  <title>Contact Us</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="../images/logo/Group-84272.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Rubik+Mono+One&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="../css/ctc.css" />
+</head>
+
+<body>
+  <header class="navbar">
+    <a href="../index.html" class="logo">
+      <img src="../images/logo/Logo-Stacked-Mascot.png" />
+    </a>
+    <div class="hamburger" id="hamburger">
+      <i class="fas fa-bars"></i>
+    </div>
+    <nav class="nav-links" id="nav-links">
+      <a href="../index.html">Home</a>
+      <a href="../index.html#about_us">About Us</a>
+      <a href="../pages/franchise.html">Franchise</a>
+      <a href="../pages/event.html">Events</a>
+      <a href="../pages/menu.html">Menu</a>
+      <a href="csr.html">C.S.R</a>
+      <a href="../pages/promotion.html">Promotion</a>
+    </nav>
+  </header>
+  <main>
+    <div class="ctc-dialog-container">
+      <div class="ctc-notification-banner ctc-hidden" id="ctcAlertSuccess">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+          <polyline points="22 4 12 14.01 9 11.01"></polyline>
+        </svg>
+        <span>We received your message! We'll get back to you soon.</span>
+      </div>
+
+      <div class="ctc-header-section">
+        <h2>Get In Touch</h2>
+        <p>We'd love to hear from you!</p>
+      </div>
+
+      <div class="ctc-content-area">
+        <form id="ctcFormContact" onsubmit="ctcHandleFormSubmit(event)">
+          <div class="ctc-input-wrapper">
+            <label for="ctcFieldName" class="ctc-field-label">Name</label>
+            <input type="text" id="ctcFieldName" name="name" class="ctc-text-input" placeholder="Your name" required>
+          </div>
+
+          <div class="ctc-input-wrapper">
+            <label for="ctcFieldEmail" class="ctc-field-label">Email Address</label>
+            <input type="email" id="ctcFieldEmail" name="email" class="ctc-text-input" placeholder="your@email.com"
+              required>
+          </div>
+
+          <div class="ctc-input-wrapper">
+            <label for="ctcFieldInquiry" class="ctc-field-label">Type of Inquiry</label>
+            <select id="ctcFieldInquiry" name="inquiryType" class="ctc-select-dropdown" required>
+              <option value="">Select an option</option>
+              <option value="general">Careers</option>
+              <option value="support">Franchise - Local</option>
+              <option value="sales">Franchise - International</option>
+              <option value="partnership">Party Cart Bookings</option>
+              <option value="feedback">Sponsorship Inqueries</option>
+            </select>
+          </div>
+
+          <div class="ctc-input-wrapper">
+            <label for="ctcFieldMessage" class="ctc-field-label">Your Message</label>
+            <textarea id="ctcFieldMessage" name="message" class="ctc-textarea-field"
+              placeholder="Tell us what's on your mind..." required></textarea>
+          </div>
+
+          <button type="submit" class="ctc-submit-action">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="22" y1="2" x2="11" y2="13"></line>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+            </svg>
+            Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="footer-left">
+          <ul class="footer-links ">
+            <li><a href="terms.html">Terms & Conditions</a></li>
+            <li><a href="privacy_policy.html">Privacy Policy</a></li>
+            <li><a href="ctc.html">Contact Us</a></li>
+          </ul>
+          <div class="footer-bottom">
+            <p>© 2025 Potato Corner. All rights reserved.</p>
+          </div>
+        </div>
+
+        <div class="footer-right">
+          <div class="footer-social ">
+            <a href="https://x.com/potatocornerph"><i class="fab fa-twitter"></i></a>
+            <a href="https://www.facebook.com/PotatoCorner/"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/potatocornerph/"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.youtube.com/user/PotatoCornerPH"><i class="fab fa-youtube"></i></a>
+          </div>
+
+          <div class="footer-search ">
+            <input type="text" placeholder="Search here..." />
+            <button type="submit">Search</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/ctc.js"></script>
+  <script src="../js/hamburger.js"></script>
+  <script src="../js/search.js"></script>
+</body>
+
+</html>

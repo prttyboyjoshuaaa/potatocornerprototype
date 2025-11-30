@@ -1,0 +1,251 @@
+@import url("../css/index.css");
+@import url("../css/header.css");
+@import url("../css/footer.css");
+@import url("../css/cornerButton.css");
+@import url("../css/search.css");
+
+.hero {
+  margin-top: 70px;
+  background: var(--green);
+  padding: 6rem 8% 5rem;
+  position: relative;
+  overflow: hidden;
+  border-radius: 0px 0px 50px 50px;
+}
+.hero-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+.hero h1 {
+  font-family: "Rubik Mono One", monospace;
+  color: var(--yellow);
+  font-weight: 400;
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  text-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+.hero p {
+  color: var(--light);
+  font-size: 1.2rem;
+  line-height: 1.8;
+  max-width: 800px;
+  margin: 0 auto;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+.last-updated {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 0.5rem 1.2rem;
+  border-radius: 20px;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: var(--light);
+}
+.terms-section {
+  padding: 5rem 8%;
+  background: linear-gradient(135deg, var(--light-green) 0%, var(--light) 100%);
+}
+.terms-content {
+  max-width: 1000px;
+  margin: 0 auto;
+  background: var(--light);
+  border-radius: 20px;
+  padding: 3rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+.terms-nav {
+  background: var(--light-green);
+  border-radius: 15px;
+  padding: 1.5rem;
+  margin-bottom: 3rem;
+}
+.terms-nav h3 {
+  color: var(--green);
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+.terms-nav ul {
+  list-style: none;
+}
+.terms-nav li {
+  margin-bottom: 0.8rem;
+}
+.terms-nav a {
+  color: var(--dark);
+  text-decoration: none;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+}
+.terms-nav a:hover {
+  color: var(--green);
+  padding-left: 0.5rem;
+}
+.terms-nav a i {
+  color: var(--green);
+  font-size: 0.8rem;
+}
+.section-block {
+  margin-bottom: 3rem;
+  scroll-margin-top: 100px;
+}
+.section-block h2 {
+  color: var(--green);
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 3px solid var(--light-green);
+}
+.section-block h3 {
+  color: var(--dark);
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+.section-block p {
+  color: var(--dark);
+  line-height: 1.8;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+.section-block ul,
+.section-block ol {
+  margin-left: 2rem;
+  margin-bottom: 1.5rem;
+}
+.section-block li {
+  color: var(--dark);
+  line-height: 1.8;
+  margin-bottom: 0.8rem;
+}
+.highlight-box {
+  background: var(--light-green);
+  border-left: 4px solid var(--green);
+  padding: 1.5rem;
+  border-radius: 10px;
+  margin: 2rem 0;
+}
+.highlight-box p {
+  margin-bottom: 0;
+  font-weight: 600;
+  color: var(--dark-green);
+}
+.contact-box {
+  background: linear-gradient(135deg, var(--green), var(--dark-green));
+  color: var(--light);
+  padding: 2rem;
+  border-radius: 15px;
+  text-align: center;
+  margin-top: 3rem;
+}
+.contact-box h3 {
+  color: var(--green);
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+.contact-box p {
+  color: var(--light);
+  margin-bottom: 1.5rem;
+}
+.mock-note {
+  background: rgba(255, 215, 0, 0.1);
+  border: 2px dashed var(--yellow);
+  padding: 1rem 1.5rem;
+  border-radius: 10px;
+  margin-top: 3rem;
+  text-align: center;
+}
+.mock-note p {
+  color: #b8860b;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin: 0;
+}
+@media (max-width: 1024px) {
+  .hero {
+    padding: 5rem 5% 4rem;
+    margin-top: 60px;
+  }
+  .hero h1 {
+    font-size: 3.2rem;
+  }
+  .terms-section {
+    padding: 4rem 5%;
+  }
+  .terms-content {
+    padding: 2.5rem;
+  }
+}
+@media (max-width: 768px) {
+  .hero {
+    padding: 4rem 5% 3.5rem;
+    border-radius: 0px 0px 30px 30px;
+  }
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+  .hero p {
+    font-size: 1.1rem;
+  }
+  .terms-section {
+    padding: 3.5rem 5%;
+  }
+  .terms-content {
+    padding: 2rem;
+  }
+  .section-block h2 {
+    font-size: 1.7rem;
+  }
+  .section-block h3 {
+    font-size: 1.2rem;
+  }
+}
+@media (max-width: 480px) {
+  .hero {
+    padding: 3.5rem 4% 3rem;
+    border-radius: 0px 0px 20px 20px;
+  }
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+  .hero p {
+    font-size: 0.95rem;
+  }
+  .terms-section {
+    padding: 3rem 4%;
+  }
+  .terms-content {
+    padding: 1.5rem;
+  }
+  .terms-nav {
+    padding: 1.2rem;
+  }
+  .section-block {
+    margin-bottom: 2rem;
+  }
+  .section-block h2 {
+    font-size: 1.5rem;
+  }
+  .section-block h3 {
+    font-size: 1.1rem;
+  }
+  .section-block p,
+  .section-block li {
+    font-size: 0.9rem;
+  }
+  .section-block ul,
+  .section-block ol {
+    margin-left: 1.5rem;
+  }
+  .contact-box {
+    padding: 1.5rem;
+  }
+}

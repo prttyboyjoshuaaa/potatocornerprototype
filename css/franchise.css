@@ -1,0 +1,221 @@
+@import url("../css/index.css");
+@import url("../css/header.css");
+@import url("../css/footer.css");
+@import url("../css/cornerButton.css");
+@import url("../css/search.css");
+
+.hero {
+  position: relative;
+  background: linear-gradient(180deg, var(--light_green) 0%, var(--yellow) 100%);
+  padding: 120px 20px 80px;
+  overflow: hidden;
+}
+.hero-content {
+  position: relative;
+  max-width: 1200px;
+  margin: 0 auto 60px;
+  text-align: center;
+  z-index: 1;
+}
+.hero-content h1 {
+  font-size: 3.5rem;
+  font-weight: 900;
+  color: var(--green);
+  margin-bottom: 24px;
+  line-height: 1.2;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.hero-content p {
+  font-size: 1.15rem;
+  line-height: 1.8;
+  color: var(--dark);
+  max-width: 900px;
+  margin: 0 auto 50px;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+.hero-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+.stat-item {
+  background-color: var(--light_green);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 20px;
+  padding: 40px 20px;
+  text-align: center;
+  transition: all 0.5s ease;
+}
+.stat-item:hover {
+  transform: translateY(-10px);
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+.stat-number {
+  font-size: 3.5rem;
+  font-weight: 900;
+  color: var(--green);
+  margin-bottom: 8px;
+  line-height: 1;
+}
+.stat-label {
+  font-size: 1rem;
+  color: var(--dark);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.hero .container {
+  position: relative;
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+  z-index: 1;
+}
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--green);
+  margin-bottom: 40px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.cta-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.fbtn {
+  padding: 0.6rem 1.5rem;
+  border-radius: 25px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  border: none !important;
+}
+.btn-primary {
+  background: var(--green);
+  color: var(--light_green);
+  box-shadow: 0 10px 30px rgba(255, 217, 61, 0.3);
+}
+.btn-primary:hover {
+  background: var(--dark_green);
+  transform: translateY(-3px);
+  box-shadow: 0 15px 40px rgba(255, 217, 61, 0.4);
+}
+.btn-secondary {
+  background: var(--dark_green);
+  color: var(--light_green);
+  border: 2px solid #ffffff;
+}
+.btn-secondary:hover {
+  background: var(--green);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(255, 255, 255, 0.3);
+}
+@media (max-width: 1024px) {
+  .hero {
+    padding: 100px 20px 60px;
+    margin-top: 100px;
+  }
+  .hero-content h1 {
+    font-size: 2.8rem;
+  }
+  .hero-content p {
+    font-size: 1.05rem;
+  }
+  .hero-stats {
+    gap: 30px;
+  }
+  .stat-number {
+    font-size: 3rem;
+  }
+  .section-title {
+    font-size: 2rem;
+  }
+  .btn {
+    min-width: 250px;
+    padding: 16px 35px;
+    font-size: 1rem;
+  }
+}
+@media (max-width: 768px) {
+  .hero {
+    padding: 80px 20px 50px;
+  }
+  .hero-content {
+    margin-bottom: 40px;
+  }
+  .hero-content h1 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+  }
+  .hero-content p {
+    font-size: 1rem;
+    line-height: 1.7;
+    margin-bottom: 40px;
+  }
+  .hero-stats {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    max-width: 400px;
+  }
+  .stat-item {
+    padding: 30px 20px;
+  }
+  .stat-number {
+    font-size: 2.8rem;
+  }
+  .stat-label {
+    font-size: 0.9rem;
+  }
+  .section-title {
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+  }
+  .cta-buttons {
+    flex-direction: column;
+    gap: 15px;
+    padding: 0 20px;
+  }
+  .fbtn {
+    width: 100%;
+    min-width: auto;
+    padding: 16px 30px;
+    font-size: 0.95rem;
+  }
+}
+@media (max-width: 480px) {
+  .hero {
+    padding: 60px 15px 40px;
+  }
+  .hero-content h1 {
+    font-size: 1.8rem;
+  }
+  .hero-content p {
+    font-size: 0.95rem;
+    margin-bottom: 30px;
+  }
+  .stat-item {
+    padding: 25px 15px;
+    border-radius: 15px;
+  }
+  .stat-number {
+    font-size: 2.5rem;
+  }
+  .stat-label {
+    font-size: 0.85rem;
+  }
+  .section-title {
+    font-size: 1.5rem;
+    margin-bottom: 25px;
+  }
+  .fbtn {
+    padding: 14px 25px;
+    font-size: 0.9rem;
+  }
+}
